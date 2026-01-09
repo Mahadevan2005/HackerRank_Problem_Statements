@@ -1,0 +1,26 @@
+-- Insert 25 sample products for testing
+INSERT INTO products (name, price, category) VALUES ('Laptop Pro', 1299.99, 'Electronics');
+INSERT INTO products (name, price, category) VALUES ('Wireless Mouse', 29.99, 'Electronics');
+INSERT INTO products (name, price, category) VALUES ('Mechanical Keyboard', 89.99, 'Electronics');
+INSERT INTO products (name, price, category) VALUES ('USB-C Hub', 49.99, 'Electronics');
+INSERT INTO products (name, price, category) VALUES ('Monitor 27inch', 349.99, 'Electronics');
+INSERT INTO products (name, price, category) VALUES ('Desk Chair', 199.99, 'Furniture');
+INSERT INTO products (name, price, category) VALUES ('Standing Desk', 399.99, 'Furniture');
+INSERT INTO products (name, price, category) VALUES ('Desk Lamp', 34.99, 'Furniture');
+INSERT INTO products (name, price, category) VALUES ('Bookshelf', 129.99, 'Furniture');
+INSERT INTO products (name, price, category) VALUES ('Coffee Maker', 79.99, 'Appliances');
+INSERT INTO products (name, price, category) VALUES ('Blender', 59.99, 'Appliances');
+INSERT INTO products (name, price, category) VALUES ('Toaster', 39.99, 'Appliances');
+INSERT INTO products (name, price, category) VALUES ('Microwave', 149.99, 'Appliances');
+INSERT INTO products (name, price, category) VALUES ('Running Shoes', 119.99, 'Sports');
+INSERT INTO products (name, price, category) VALUES ('Yoga Mat', 29.99, 'Sports');
+INSERT INTO products (name, price, category) VALUES ('Dumbbells Set', 89.99, 'Sports');
+INSERT INTO products (name, price, category) VALUES ('Resistance Bands', 24.99, 'Sports');
+INSERT INTO products (name, price, category) VALUES ('Water Bottle', 19.99, 'Sports');
+INSERT INTO products (name, price, category) VALUES ('Backpack', 49.99, 'Accessories');
+INSERT INTO products (name, price, category) VALUES ('Sunglasses', 79.99, 'Accessories');
+INSERT INTO products (name, price, category) VALUES ('Watch', 199.99, 'Accessories');
+INSERT INTO products (name, price, category) VALUES ('Wallet', 39.99, 'Accessories');
+INSERT INTO products (name, price, category) VALUES ('Phone Case', 19.99, 'Accessories');
+INSERT INTO products (name, price, category) VALUES ('Headphones', 149.99, 'Electronics');
+INSERT INTO products (name, price, category) VALUES ('Tablet', 499.99, 'Electronics');

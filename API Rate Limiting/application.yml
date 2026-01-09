@@ -1,0 +1,6 @@
+rate-limiter:
+  max-requests: 5
+  window-size-seconds: 60
+
+server:
+  port: 8080
